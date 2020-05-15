@@ -5,6 +5,7 @@
   - [FPS Game Tutorial](https://www.youtube.com/watch?v=F63lMZXwCV8)
   - [FPS Game BLEND File](https://github.com/underpig1/neuro-bge/raw/master/fps-tutorial.blend)
 - [Drivers and NeuroBGE](https://github.com/underpig1/neuro-bge/wiki/Drivers-and-NeuroBGE)
+- [Keymap and Interface](https://github.com/underpig1/neuro-bge/wiki/Keymap-and-Interface)
 - [Build](https://github.com/underpig1/neuro-bge/wiki/Build)
 - [Nodes](https://github.com/underpig1/neuro-bge/wiki/Nodes)
   - [Action Node](https://github.com/underpig1/neuro-bge/wiki/Nodes#action-node)
