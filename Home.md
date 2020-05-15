@@ -4,7 +4,7 @@
   - [Install](https://github.com/underpig1/neuro-bge/archive/master.zip)
 - [Creating an FPS Game](https://github.com/underpig1/neuro-bge/wiki/Creating-an-FPS-Game)
   - [FPS Game Tutorial](https://www.youtube.com/watch?v=F63lMZXwCV8)
-  - [FPS Game Tutorial BLEND File](https://github.com/underpig1/neuro-bge/raw/master/fps-tutorial.blend)
+  - [FPS Game BLEND File](https://github.com/underpig1/neuro-bge/raw/master/fps-tutorial.blend)
 - [Drivers and NeuroBGE](https://github.com/underpig1/neuro-bge/wiki/Drivers-and-NeuroBGE)
 - [Build](https://github.com/underpig1/neuro-bge/wiki/Build)
 - [Nodes](https://github.com/underpig1/neuro-bge/wiki/Nodes)
