@@ -5,3 +5,8 @@
 - [Drivers and NeuroBGE](https://github.com/underpig1/neuro-bge/wiki/Drivers-and-NeuroBGE)
 - [Build](https://github.com/underpig1/neuro-bge/wiki/Build)
 - [Nodes](https://github.com/underpig1/neuro-bge/wiki/Nodes)
+  - [Action Node](https://github.com/underpig1/neuro-bge/wiki/Nodes#action-node)
+  - [Input Node](https://github.com/underpig1/neuro-bge/wiki/Nodes#input-node)
+  - [Controller Node](https://github.com/underpig1/neuro-bge/wiki/Nodes#controller-node)
+  - [Event Node](https://github.com/underpig1/neuro-bge/wiki/Nodes#event-node)
+  - [Output Node](https://github.com/underpig1/neuro-bge/wiki/Nodes#output-node)
